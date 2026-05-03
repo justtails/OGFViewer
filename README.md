@@ -8,10 +8,12 @@ I've uploaded this project to GitHub because the status and hosting reliability 
 
 > [!CAUTION]
 > Please note that the source code for **Version 1.0.3** and **Version 1.0.4** were not found; it is possible these versions were never publicly released.  
-> Furthermore, any version labeled 1.0.5 found elsewhere online is not affiliated with, nor part of, this software
+> Furthermore, any version labeled 1.0.5 found elsewhere online is not affiliated with, nor part of, this software.
 
 > [!IMPORTANT]
-> If you want to research original source code just switch branch into [legacy][legacy_link]
+> This branch contains a modified version of the source code. See details below.
+> * If you want to research original source code just switch branch into [legacy][legacy_link]
+> * If you want to gain new experience switch branch into [master][master_link]
 
 > [!NOTE]
 > The most significant update in this version is that it has been successfully recompiled and built using modern Microsoft compilers. For a detailed breakdown of changes, please refer to the changelog below.
@@ -58,5 +60,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 [ogfv_dload_link]: http://stalkerin.gameru.net/modules.php?name=Downloads&d_op=viewdownload&cid=10&min=10&orderby=titleA&show=10
 [stgameru_link]: http://stalkerin.gameru.net
 [legacy_link]: https://github.com/justtails/OGFViewer/tree/legacy
+[master_link]: https://github.com/justtails/OGFViewer/tree/master
 [glew_link]: https://sourceforge.net/projects/glew/
 [glext_link]: https://sourceforge.net/projects/glextwin32/
